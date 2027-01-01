@@ -1,5 +1,7 @@
 # Selective recomputation in a recurrent model
 
+[简体中文](README.zh.md)
+
 A line reads a register to find out which register to read next. A later correction can change both the answer and its source. A sleeping line that keeps listening to the old source can miss the correction.
 
 **Can skipping a line save time?** If the next line needs its answer, skipping it can be wrong. If the answer gets overwritten before anyone reads it, even a correct update can waste work. The [original study](note.pdf) asks which lines may safely sleep. The [cost supplement](costs/supplement.pdf) measures what those decisions cost when a line also computes a vector.
